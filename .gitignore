@@ -1,0 +1,44 @@
+# Backend
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+.idea/
+.classpath
+.project
+.settings/
+*.swp
+*.swo
+
+# Frontend
+node_modules/
+dist/
+.env.local
+.env.*.local
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Dependencies
+package-lock.json
+yarn.lock
+
+# Build
+build/
+dist/
+
+frontend/.env

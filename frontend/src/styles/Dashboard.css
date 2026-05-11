@@ -1,0 +1,77 @@
+.dashboard-container {
+    min-height: 100vh;
+    background-color: var(--light-bg);
+}
+
+.navbar {
+    background: white;
+    padding: 20px 40px;
+    box-shadow: var(--shadow);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .navbar-brand h1 {
+        color: var(--primary-color);
+        font-size: 24px;
+        margin: 0;
+    }
+    .navbar-menu {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        p {
+            color: var(--dark-text);
+            font-weight: 600;
+            margin: 0;
+            font-size: 16px;
+        }
+    }
+}
+
+.dashboard-content {
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: all 0.3s ease;
+    h2 {
+        color: var(--dark-text);
+        font-size: 20px;
+        margin-bottom: 12px;
+    }
+    p {
+        color: var(--light-text);
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+    &:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-lg);
+    }
+    a {
+        display: inline-block;
+        background-color: var(--primary-color);
+        color: white;
+        padding: 12px 24px;
+        border-radius: 6px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: all 0.2s ease;
+        &:hover {
+            background-color: var(--primary-dark);
+        }
+    }
+}
